@@ -1,0 +1,24 @@
+{
+  "name": "kanwar-aaryaman-singh-portfolio",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"vite\" \"node server/index.js\"",
+    "client": "vite",
+    "server": "node server/index.js",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "canvas-confetti": "^1.9.4",
+    "concurrently": "latest",
+    "express": "latest",
+    "framer-motion": "^13.1.1",
+    "lucide-react": "^1.37.0",
+    "react": "latest",
+    "react-dom": "latest",
+    "vite": "latest"
+  }
+}
